@@ -13,7 +13,7 @@ export default defineConfig({
   srcExclude: ['**/.obsidian/**', '**/.trash/**', '**/_*/**', '**/templates/**'],
   cleanUrls: true,
   lastUpdated: true,
-  // base: '/repo-navn/',   // kun hvis siden ikke ligger på roden af et domæne
+  base: '/portfolio_specialisering/',   // kun hvis siden ikke ligger på roden af et domæne
   themeConfig: {
     sidebar: buildSidebar(notesDir),
     search: { provider: 'local' },
