@@ -1,0 +1,5 @@
+node_modules/
+.vitepress/dist/
+.vitepress/cache/
+notes/.obsidian/workspace*.json
+notes/.trash/

@@ -1,0 +1,20 @@
+{
+  "name": "have",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nolebase/markdown-it-bi-directional-links": "^2.21.1",
+    "markdown-it": "^14.3.3",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.47"
+  },
+  "type": "module"
+}
